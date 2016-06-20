@@ -6,11 +6,16 @@ Before you can integrate Rover into your iOS apps, there are a handful of steps 
 You will complete the following steps in the [Apple Developer Member Center](https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjujpDFrbfNAhWLz4MKHYubDisQFggbMAA&url=https%3A%2F%2Fdeveloper.apple.com%2Faccount%2F&usg=AFQjCNEYcjTv3BrprwaXyP9RlsLiIiEM-g&bvm=bv.124817099,d.aXo) to obtain the certificate that is required to use APNS.
 
 #### Find Your Application
-1. In the Apple Developer Members Center, click on Identifiers under iOS Apps.
+In the Apple Developer Members Center, click on Identifiers under iOS Apps.
+
 ![](https://images-rover-io.imgix.net/wiki/apns1.jpg)
-2.  Locate your application in the list. (If you haven't created an app yet, click the **+** symbol and fill out the form, making sure to check the Push Notifications checkbox.)
+
+Locate your application in the list. (If you haven't created an app yet, click the **+** symbol and fill out the form, making sure to check the Push Notifications checkbox.)
+
 ![](https://images-rover-io.imgix.net/wiki/apns2.jpg)
-3. Click on your app to expand to see that push notifications have a yellow or green status icon. Click Edit.
+
+Click on your app to expand to see that push notifications have a yellow or green status icon. Click Edit.
+
 ![](https://images-rover-io.imgix.net/wiki/apns7.jpg)
 
 #### Create the Certificate
