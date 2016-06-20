@@ -6,7 +6,7 @@ Before you can integrate Rover into your iOS apps, there are a handful of steps 
 You will complete the following steps in the [Apple Developer Member Center](https://www.google.ca/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjujpDFrbfNAhWLz4MKHYubDisQFggbMAA&url=https%3A%2F%2Fdeveloper.apple.com%2Faccount%2F&usg=AFQjCNEYcjTv3BrprwaXyP9RlsLiIiEM-g&bvm=bv.124817099,d.aXo) to obtain the certificate that is required to use APNS.
 
 #### Find Your Application
-In the Apple Developer Members Center, click on Identifiers under iOS Apps.
+In the Apple Developer Members Center, click on **Certificates, Identifiers & Profiles** under iOS Apps.
 
 ![](https://images-rover-io.imgix.net/wiki/apns1.jpg)
 
@@ -51,6 +51,8 @@ When saving the file, use the Personal Information Exchange (.p12) format.
 ![](https://images-rover-io.imgix.net/wiki/apns14.jpg)
 
 Click Save. You will be asked to add a password to this file. Use whatever password you like. **IMPORTANT**: This is the password you will use when uploading the file to Rover.
+
+![](https://images-rover-io.imgix.net/wiki/apns15.jpg)
 
 Congratulations, you've successfully created a APNS certificate! Finally we will integrate this into the Rover CMS.
 
